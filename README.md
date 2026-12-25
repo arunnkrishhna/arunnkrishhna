@@ -26,7 +26,7 @@ Interested in **Embedded Systems**, **VLSI / FPGA Design**, **KiCad PCB Layout**
 - **[Camera-Free IoT Elder-Care Monitor](#)** — Dual-node ESP32 wearable & home monitoring prototype integrated with a Blynk IoT dashboard.
 
 ### Analog & Discrete Circuits
-- **[Automatic Gain Control (AGC) Loop](https://github.com/arunnkrishhna/agc-loop-optocoupler)** — LED-LDR optocoupler and op-amp feedback loop simulated in Proteus 8.17 & LTspice.
+- **[Automatic Gain Control (AGC) Loop](https://github.com/arunnkrishhna/age-loop-optocoupler)** — LED-LDR optocoupler and op-amp feedback loop simulated in Proteus 8.17 & LTspice.
 - **[20-LED Digital Roulette Wheel](#)** — Discrete breadboard circuit using NE555, CD4017, and CD4013 ICs.
 
 ### Digital Logic & Coursework Labs
